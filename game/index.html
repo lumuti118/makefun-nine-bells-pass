@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nine Bells Pass — When the Mountain Calls, an ASCII Roguelike</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="title">NINE BELLS PASS <span>— when the mountain calls, answer with gear</span></div>
+    <div id="seedline"></div>
+  </header>
+  <main>
+    <section id="mapwrap">
+      <div id="map"></div>
+      <div id="regionlabels"></div>
+      <div id="banner" hidden></div>
+      <div id="outcome" hidden></div>
+    </section>
+    <aside id="panel">
+      <div id="vitals"></div>
+      <div id="quest"></div>
+      <div id="encounter"></div>
+      <div id="gear"></div>
+      <div id="log"></div>
+      <div id="keys"><b>arrows/WASD/hjkl</b> move · bump = strike · <b>1</b> strike <b>2</b> brace
+        <b>3</b> bait <b>4</b> shove/ring · <b>e</b> eat <b>.</b> wait <b>?</b> help <b>S</b> seed <b>N</b> new<br>
+        <span id="credits">Credits: ASCII drawn in code — no itch.io pack used, none owed. Original, not a fork/port.</span></div>
+    </aside>
+  </main>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
